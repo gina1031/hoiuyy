@@ -1,0 +1,14 @@
+stomach||Aiyoyo! My stomach!
+tahan|ms|Alamak! Tak tahan!
+sakit|ms|Sakit perut!
+toutung|yue|哇，肚痛呀！
+poop|yue|我要屙屎呀！让开！
+urgent|yue|唔得啦，好急呀！
+relief|yue|好舒服呀～
+legs|yue|屙到脚软…
+cirit|ms|Alamak, cirit-birit!
+mouleh||Mou lei ah, cannot hold!
+push||Nnnngh… push!
+big||Wah lau, so big one!
+kimochi|ja|Ahh～ 気持ちいい～
+yamete|ja|やめて～！
