@@ -1,0 +1,65 @@
+hello|F||Sound on! Hello boss!
+stomach|M||Aiyoyo! My stomach!
+tahan|F|ms|Alamak! Tak tahan!
+sakit|M|ms|Sakit perut!
+toutung|M|yue|哇，肚痛呀！
+poop|F|yue|我要屙屎呀！让开！
+urgent|M|yue|唔得啦，好急呀！
+relief|M|yue|好舒服呀～
+legs|F|yue|屙到脚软…
+cirit|M|ms|Alamak, cirit-birit!
+mouleh|F||Mou lei ah, cannot hold!
+push|M||Nnnngh… push!
+big|M||Wah lau, so big one!
+caught|F||Ahem! Caught you two!
+wahlau|F||Wah lau eh! Caught you two!
+boyfriend|F||Eh?! Why you nap with my boyfriend?!
+boyfriend2|F||Wah lau eh! My boyfriend leh?!
+seilor|M||Alamak! Sei lor!
+testing|M||We were… testing the bed!
+habis|F|ms|Habislah kita!
+backwork|F||Aiyoyo, back to work lah!
+notthink|M||Boss, not what you think!
+hmph|F||Hmph!
+kyaa|F||Kyaa~! Get out!
+gomen|M||Gomen! Wrong door!
+lala|F||La la la la la~
+blackout|M||Eh?! Blackout!
+tnb|F||Alamak! TNB again!
+gelap|M|ms|Gelap!
+notsaved|F||Sei lor, file not saved!
+ayam|M||Ayam! Come back!
+siapa|F|ms|Siapa bawa ayam masuk office?!
+royal|M||Royal flush!
+kalah|F||Aiyo, kalah lagi…
+cheat|M||You cheat ah?!
+bigtwo|F||Jom main daun! Big Two!
+bullseye|M||Bullseye!
+missed|F||Aiyo, missed!
+offkey|M||Off key lah!
+encore|F||Encore! アンコール！
+loan|F||Ding ding ding! Loan approved!
+huat|M||Huat ah!
+clap|F||Wah, syok!
+thanks|M||Thank you! Huat ah!
+durian|M||Durian party!
+bauapa|F|ms|Bau apa ni?!
+licin|M|ms|Licin! Aduh!
+tolong|F||Tolong! Lift stuck!
+pretty|M||Boss, you look so pretty today!
+noraise|F||Hmm… still no raise!
+ohayo|F||Ohayo~!
+darling|F||Darling, makan dulu~
+xmas|M||Merry Christmas! Huat ah!
+closed|F||Congratulations! Closed a sale! Huat ah!
+cg_Kelix|F||Congratulations Kelix!
+cg_Fiona|F||Congratulations Fiona!
+cg_Yee_Leng|F||Congratulations Yee Leng!
+cg_Anson|F||Congratulations Anson!
+cg_Ally|F||Congratulations Ally!
+cg_Kelvin|F||Congratulations Kelvin!
+cg_Alex|F||Congratulations Alex!
+cg_Brandon|F||Congratulations Brandon!
+cg_Kesavan|F||Congratulations Kesavan!
+cg_Jackson|F||Congratulations Jackson!
+cg_Gina|M||Congratulations Gina!
